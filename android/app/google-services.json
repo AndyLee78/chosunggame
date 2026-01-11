@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "727195517858",
+    "project_id": "gamefirstquiz",
+    "storage_bucket": "gamefirstquiz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:727195517858:android:921ecd1638aea34a7368fb",
+        "android_client_info": {
+          "package_name": "com.gamefirstquiz.novelsoft"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxf79QBFKA3msb-7FC2ipPzp3bY3YGwT0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
